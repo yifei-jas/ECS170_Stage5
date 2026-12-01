@@ -1,0 +1,31 @@
+{
+  "config": {
+    "hidden": 32,
+    "dropout": 0.5,
+    "learning_rate": 0.01,
+    "l2": 0.0005,
+    "max_epochs": 200,
+    "patience": 10,
+    "checkpoint_selection": "minimum validation cross-entropy",
+    "early_stopping": "10 consecutive epochs without a new minimum",
+    "device": "cuda"
+  },
+  "protocols": [
+    "course"
+  ],
+  "split_seeds": [
+    0,
+    1,
+    2
+  ],
+  "datasets": [
+    "cora",
+    "citeseer",
+    "pubmed"
+  ],
+  "paper_reference": {
+    "citeseer": 0.679,
+    "cora": 0.801,
+    "pubmed": 0.789
+  }
+}

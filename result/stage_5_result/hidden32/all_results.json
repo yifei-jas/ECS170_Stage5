@@ -1,0 +1,740 @@
+[
+  {
+    "config": {
+      "hidden": 32,
+      "dropout": 0.5,
+      "learning_rate": 0.01,
+      "l2": 0.0005,
+      "max_epochs": 200,
+      "patience": 10,
+      "checkpoint_selection": "minimum validation cross-entropy",
+      "early_stopping": "10 consecutive epochs without a new minimum",
+      "device": "cuda",
+      "dataset": "cora",
+      "protocol": "course",
+      "split_seed": 0,
+      "initialization_seed": 1000
+    },
+    "statistics": {
+      "nodes": 2708,
+      "features": 1433,
+      "classes": 7,
+      "directed_input_links": 5429,
+      "undirected_edges": 5278
+    },
+    "training_nodes": 140,
+    "validation_nodes": 500,
+    "test_nodes": 1050,
+    "best_epoch": 100,
+    "epochs_completed": 110,
+    "training_seconds": 0.9615805000066757,
+    "validation_loss": 0.8797222971916199,
+    "validation_accuracy": 0.7640000581741333,
+    "test_loss": 0.8181236982345581,
+    "test_accuracy": 0.8057142857142857,
+    "precision_macro": 0.8105877690207636,
+    "recall_macro": 0.8057142857142857,
+    "f1_macro": 0.8042077597495646,
+    "confusion_matrix": [
+      [
+        101,
+        3,
+        1,
+        2,
+        8,
+        16,
+        19
+      ],
+      [
+        0,
+        144,
+        3,
+        0,
+        3,
+        0,
+        0
+      ],
+      [
+        4,
+        6,
+        111,
+        9,
+        5,
+        4,
+        11
+      ],
+      [
+        10,
+        1,
+        9,
+        107,
+        5,
+        4,
+        14
+      ],
+      [
+        1,
+        6,
+        2,
+        0,
+        139,
+        0,
+        2
+      ],
+      [
+        3,
+        0,
+        0,
+        1,
+        1,
+        129,
+        16
+      ],
+      [
+        2,
+        5,
+        11,
+        5,
+        7,
+        5,
+        115
+      ]
+    ],
+    "parameters": 46080
+  },
+  {
+    "config": {
+      "hidden": 32,
+      "dropout": 0.5,
+      "learning_rate": 0.01,
+      "l2": 0.0005,
+      "max_epochs": 200,
+      "patience": 10,
+      "checkpoint_selection": "minimum validation cross-entropy",
+      "early_stopping": "10 consecutive epochs without a new minimum",
+      "device": "cuda",
+      "dataset": "cora",
+      "protocol": "course",
+      "split_seed": 1,
+      "initialization_seed": 1001
+    },
+    "statistics": {
+      "nodes": 2708,
+      "features": 1433,
+      "classes": 7,
+      "directed_input_links": 5429,
+      "undirected_edges": 5278
+    },
+    "training_nodes": 140,
+    "validation_nodes": 500,
+    "test_nodes": 1050,
+    "best_epoch": 172,
+    "epochs_completed": 182,
+    "training_seconds": 0.8841032999916933,
+    "validation_loss": 0.763474702835083,
+    "validation_accuracy": 0.800000011920929,
+    "test_loss": 0.6920012831687927,
+    "test_accuracy": 0.8228571428571428,
+    "precision_macro": 0.8334848378185039,
+    "recall_macro": 0.8228571428571428,
+    "f1_macro": 0.8249992396340753,
+    "confusion_matrix": [
+      [
+        117,
+        1,
+        1,
+        3,
+        5,
+        8,
+        15
+      ],
+      [
+        1,
+        141,
+        1,
+        0,
+        4,
+        1,
+        2
+      ],
+      [
+        2,
+        2,
+        118,
+        7,
+        7,
+        1,
+        13
+      ],
+      [
+        2,
+        0,
+        7,
+        116,
+        2,
+        4,
+        19
+      ],
+      [
+        0,
+        12,
+        4,
+        0,
+        132,
+        0,
+        2
+      ],
+      [
+        4,
+        0,
+        5,
+        0,
+        0,
+        119,
+        22
+      ],
+      [
+        6,
+        1,
+        5,
+        3,
+        6,
+        8,
+        121
+      ]
+    ],
+    "parameters": 46080
+  },
+  {
+    "config": {
+      "hidden": 32,
+      "dropout": 0.5,
+      "learning_rate": 0.01,
+      "l2": 0.0005,
+      "max_epochs": 200,
+      "patience": 10,
+      "checkpoint_selection": "minimum validation cross-entropy",
+      "early_stopping": "10 consecutive epochs without a new minimum",
+      "device": "cuda",
+      "dataset": "cora",
+      "protocol": "course",
+      "split_seed": 2,
+      "initialization_seed": 1002
+    },
+    "statistics": {
+      "nodes": 2708,
+      "features": 1433,
+      "classes": 7,
+      "directed_input_links": 5429,
+      "undirected_edges": 5278
+    },
+    "training_nodes": 140,
+    "validation_nodes": 500,
+    "test_nodes": 1050,
+    "best_epoch": 149,
+    "epochs_completed": 159,
+    "training_seconds": 0.7653336999937892,
+    "validation_loss": 0.8188110589981079,
+    "validation_accuracy": 0.7680000066757202,
+    "test_loss": 0.7490504384040833,
+    "test_accuracy": 0.7780952380952381,
+    "precision_macro": 0.7919535276031608,
+    "recall_macro": 0.7780952380952381,
+    "f1_macro": 0.7787152619002259,
+    "confusion_matrix": [
+      [
+        124,
+        1,
+        0,
+        1,
+        2,
+        13,
+        9
+      ],
+      [
+        3,
+        119,
+        2,
+        0,
+        23,
+        2,
+        1
+      ],
+      [
+        8,
+        1,
+        101,
+        10,
+        13,
+        2,
+        15
+      ],
+      [
+        19,
+        1,
+        9,
+        106,
+        2,
+        2,
+        11
+      ],
+      [
+        3,
+        2,
+        4,
+        0,
+        138,
+        2,
+        1
+      ],
+      [
+        11,
+        2,
+        0,
+        1,
+        0,
+        109,
+        27
+      ],
+      [
+        6,
+        1,
+        3,
+        6,
+        5,
+        9,
+        120
+      ]
+    ],
+    "parameters": 46080
+  },
+  {
+    "config": {
+      "hidden": 32,
+      "dropout": 0.5,
+      "learning_rate": 0.01,
+      "l2": 0.0005,
+      "max_epochs": 200,
+      "patience": 10,
+      "checkpoint_selection": "minimum validation cross-entropy",
+      "early_stopping": "10 consecutive epochs without a new minimum",
+      "device": "cuda",
+      "dataset": "citeseer",
+      "protocol": "course",
+      "split_seed": 0,
+      "initialization_seed": 1000
+    },
+    "statistics": {
+      "nodes": 3312,
+      "features": 3703,
+      "classes": 6,
+      "directed_input_links": 4715,
+      "undirected_edges": 4536
+    },
+    "training_nodes": 120,
+    "validation_nodes": 500,
+    "test_nodes": 1200,
+    "best_epoch": 158,
+    "epochs_completed": 168,
+    "training_seconds": 0.8049095000023954,
+    "validation_loss": 1.033031940460205,
+    "validation_accuracy": 0.706000030040741,
+    "test_loss": 1.0989670753479004,
+    "test_accuracy": 0.6575,
+    "precision_macro": 0.6618634678626519,
+    "recall_macro": 0.6575,
+    "f1_macro": 0.6551016297025752,
+    "confusion_matrix": [
+      [
+        87,
+        21,
+        11,
+        13,
+        22,
+        46
+      ],
+      [
+        14,
+        161,
+        3,
+        8,
+        7,
+        7
+      ],
+      [
+        26,
+        6,
+        132,
+        10,
+        23,
+        3
+      ],
+      [
+        11,
+        7,
+        3,
+        143,
+        30,
+        6
+      ],
+      [
+        5,
+        9,
+        11,
+        6,
+        161,
+        8
+      ],
+      [
+        40,
+        6,
+        9,
+        7,
+        33,
+        105
+      ]
+    ],
+    "parameters": 118688
+  },
+  {
+    "config": {
+      "hidden": 32,
+      "dropout": 0.5,
+      "learning_rate": 0.01,
+      "l2": 0.0005,
+      "max_epochs": 200,
+      "patience": 10,
+      "checkpoint_selection": "minimum validation cross-entropy",
+      "early_stopping": "10 consecutive epochs without a new minimum",
+      "device": "cuda",
+      "dataset": "citeseer",
+      "protocol": "course",
+      "split_seed": 1,
+      "initialization_seed": 1001
+    },
+    "statistics": {
+      "nodes": 3312,
+      "features": 3703,
+      "classes": 6,
+      "directed_input_links": 4715,
+      "undirected_edges": 4536
+    },
+    "training_nodes": 120,
+    "validation_nodes": 500,
+    "test_nodes": 1200,
+    "best_epoch": 170,
+    "epochs_completed": 180,
+    "training_seconds": 0.8082075999991503,
+    "validation_loss": 0.9854204654693604,
+    "validation_accuracy": 0.7220000624656677,
+    "test_loss": 1.0187976360321045,
+    "test_accuracy": 0.7,
+    "precision_macro": 0.701766729289273,
+    "recall_macro": 0.7000000000000001,
+    "f1_macro": 0.6903050963660369,
+    "confusion_matrix": [
+      [
+        77,
+        52,
+        12,
+        9,
+        17,
+        33
+      ],
+      [
+        7,
+        180,
+        0,
+        5,
+        1,
+        7
+      ],
+      [
+        10,
+        7,
+        155,
+        6,
+        17,
+        5
+      ],
+      [
+        4,
+        26,
+        9,
+        141,
+        16,
+        4
+      ],
+      [
+        4,
+        6,
+        12,
+        6,
+        167,
+        5
+      ],
+      [
+        22,
+        12,
+        6,
+        13,
+        27,
+        120
+      ]
+    ],
+    "parameters": 118688
+  },
+  {
+    "config": {
+      "hidden": 32,
+      "dropout": 0.5,
+      "learning_rate": 0.01,
+      "l2": 0.0005,
+      "max_epochs": 200,
+      "patience": 10,
+      "checkpoint_selection": "minimum validation cross-entropy",
+      "early_stopping": "10 consecutive epochs without a new minimum",
+      "device": "cuda",
+      "dataset": "citeseer",
+      "protocol": "course",
+      "split_seed": 2,
+      "initialization_seed": 1002
+    },
+    "statistics": {
+      "nodes": 3312,
+      "features": 3703,
+      "classes": 6,
+      "directed_input_links": 4715,
+      "undirected_edges": 4536
+    },
+    "training_nodes": 120,
+    "validation_nodes": 500,
+    "test_nodes": 1200,
+    "best_epoch": 159,
+    "epochs_completed": 169,
+    "training_seconds": 0.7426664000086021,
+    "validation_loss": 1.0375752449035645,
+    "validation_accuracy": 0.706000030040741,
+    "test_loss": 1.0588765144348145,
+    "test_accuracy": 0.665,
+    "precision_macro": 0.6628899274875302,
+    "recall_macro": 0.665,
+    "f1_macro": 0.6593419730103197,
+    "confusion_matrix": [
+      [
+        80,
+        23,
+        28,
+        10,
+        16,
+        43
+      ],
+      [
+        29,
+        154,
+        2,
+        7,
+        3,
+        5
+      ],
+      [
+        9,
+        14,
+        155,
+        1,
+        12,
+        9
+      ],
+      [
+        7,
+        19,
+        7,
+        136,
+        24,
+        7
+      ],
+      [
+        3,
+        3,
+        21,
+        4,
+        163,
+        6
+      ],
+      [
+        32,
+        6,
+        11,
+        7,
+        34,
+        110
+      ]
+    ],
+    "parameters": 118688
+  },
+  {
+    "config": {
+      "hidden": 32,
+      "dropout": 0.5,
+      "learning_rate": 0.01,
+      "l2": 0.0005,
+      "max_epochs": 200,
+      "patience": 10,
+      "checkpoint_selection": "minimum validation cross-entropy",
+      "early_stopping": "10 consecutive epochs without a new minimum",
+      "device": "cuda",
+      "dataset": "pubmed",
+      "protocol": "course",
+      "split_seed": 0,
+      "initialization_seed": 1000
+    },
+    "statistics": {
+      "nodes": 19717,
+      "features": 500,
+      "classes": 3,
+      "directed_input_links": 44324,
+      "undirected_edges": 44324
+    },
+    "training_nodes": 60,
+    "validation_nodes": 500,
+    "test_nodes": 600,
+    "best_epoch": 68,
+    "epochs_completed": 78,
+    "training_seconds": 0.5197171000181697,
+    "validation_loss": 0.6263812780380249,
+    "validation_accuracy": 0.7800000309944153,
+    "test_loss": 0.6167645454406738,
+    "test_accuracy": 0.7733333333333333,
+    "precision_macro": 0.771228282420943,
+    "recall_macro": 0.7733333333333334,
+    "f1_macro": 0.7712320782918743,
+    "confusion_matrix": [
+      [
+        177,
+        8,
+        15
+      ],
+      [
+        16,
+        152,
+        32
+      ],
+      [
+        25,
+        40,
+        135
+      ]
+    ],
+    "parameters": 16096
+  },
+  {
+    "config": {
+      "hidden": 32,
+      "dropout": 0.5,
+      "learning_rate": 0.01,
+      "l2": 0.0005,
+      "max_epochs": 200,
+      "patience": 10,
+      "checkpoint_selection": "minimum validation cross-entropy",
+      "early_stopping": "10 consecutive epochs without a new minimum",
+      "device": "cuda",
+      "dataset": "pubmed",
+      "protocol": "course",
+      "split_seed": 1,
+      "initialization_seed": 1001
+    },
+    "statistics": {
+      "nodes": 19717,
+      "features": 500,
+      "classes": 3,
+      "directed_input_links": 44324,
+      "undirected_edges": 44324
+    },
+    "training_nodes": 60,
+    "validation_nodes": 500,
+    "test_nodes": 600,
+    "best_epoch": 77,
+    "epochs_completed": 87,
+    "training_seconds": 0.41073839997989126,
+    "validation_loss": 0.6186065673828125,
+    "validation_accuracy": 0.7600000500679016,
+    "test_loss": 0.5926090478897095,
+    "test_accuracy": 0.7666666666666667,
+    "precision_macro": 0.7663551895259212,
+    "recall_macro": 0.7666666666666666,
+    "f1_macro": 0.7648559670781894,
+    "confusion_matrix": [
+      [
+        169,
+        11,
+        20
+      ],
+      [
+        14,
+        161,
+        25
+      ],
+      [
+        22,
+        48,
+        130
+      ]
+    ],
+    "parameters": 16096
+  },
+  {
+    "config": {
+      "hidden": 32,
+      "dropout": 0.5,
+      "learning_rate": 0.01,
+      "l2": 0.0005,
+      "max_epochs": 200,
+      "patience": 10,
+      "checkpoint_selection": "minimum validation cross-entropy",
+      "early_stopping": "10 consecutive epochs without a new minimum",
+      "device": "cuda",
+      "dataset": "pubmed",
+      "protocol": "course",
+      "split_seed": 2,
+      "initialization_seed": 1002
+    },
+    "statistics": {
+      "nodes": 19717,
+      "features": 500,
+      "classes": 3,
+      "directed_input_links": 44324,
+      "undirected_edges": 44324
+    },
+    "training_nodes": 60,
+    "validation_nodes": 500,
+    "test_nodes": 600,
+    "best_epoch": 120,
+    "epochs_completed": 130,
+    "training_seconds": 0.6043738999869674,
+    "validation_loss": 0.5487536787986755,
+    "validation_accuracy": 0.8020000457763672,
+    "test_loss": 0.5203330516815186,
+    "test_accuracy": 0.825,
+    "precision_macro": 0.8267454767454767,
+    "recall_macro": 0.8250000000000001,
+    "f1_macro": 0.8246659625727742,
+    "confusion_matrix": [
+      [
+        174,
+        10,
+        16
+      ],
+      [
+        13,
+        171,
+        16
+      ],
+      [
+        11,
+        39,
+        150
+      ]
+    ],
+    "parameters": 16096
+  }
+]

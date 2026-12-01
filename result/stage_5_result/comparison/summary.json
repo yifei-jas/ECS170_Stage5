@@ -1,0 +1,68 @@
+[
+  {
+    "dataset": "cora",
+    "protocol": "course",
+    "runs": 10,
+    "accuracy_mean": 0.8077142857142856,
+    "accuracy_sd": 0.020843633130433133,
+    "accuracy_sem": 0.00659133554051142,
+    "precision_macro": 0.8138319188411718,
+    "recall_macro": 0.8077142857142856,
+    "f1_macro": 0.8076107824047177
+  },
+  {
+    "dataset": "cora",
+    "protocol": "paper",
+    "runs": 10,
+    "accuracy_mean": 0.7924000000000001,
+    "accuracy_sd": 0.014997777613144346,
+    "accuracy_sem": 0.00474271370982198,
+    "precision_macro": 0.7707829957838477,
+    "recall_macro": 0.8073542683077146,
+    "f1_macro": 0.7820676436775805
+  },
+  {
+    "dataset": "citeseer",
+    "protocol": "course",
+    "runs": 10,
+    "accuracy_mean": 0.6605833333333333,
+    "accuracy_sd": 0.015708818393139628,
+    "accuracy_sem": 0.004967564547226758,
+    "precision_macro": 0.6631294882042971,
+    "recall_macro": 0.6605833333333333,
+    "f1_macro": 0.653804388186105
+  },
+  {
+    "dataset": "citeseer",
+    "protocol": "paper",
+    "runs": 10,
+    "accuracy_mean": 0.6901,
+    "accuracy_sd": 0.010049322807477532,
+    "accuracy_sem": 0.0031778749013906776,
+    "precision_macro": 0.6682964786519188,
+    "recall_macro": 0.6588168543222613,
+    "f1_macro": 0.6546543644903949
+  },
+  {
+    "dataset": "pubmed",
+    "protocol": "course",
+    "runs": 10,
+    "accuracy_mean": 0.7923333333333332,
+    "accuracy_sd": 0.03150739674080861,
+    "accuracy_sem": 0.009963513684352106,
+    "precision_macro": 0.7948599196551844,
+    "recall_macro": 0.7923333333333333,
+    "f1_macro": 0.7915335252115312
+  },
+  {
+    "dataset": "pubmed",
+    "protocol": "paper",
+    "runs": 10,
+    "accuracy_mean": 0.7807999999999999,
+    "accuracy_sd": 0.024625190354594238,
+    "accuracy_sem": 0.0077871689335727206,
+    "precision_macro": 0.7768016680585175,
+    "recall_macro": 0.7924747334505432,
+    "f1_macro": 0.7783571956204932
+  }
+]
